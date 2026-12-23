@@ -11,7 +11,7 @@ onderstationdata); licentie, meldplicht en herkomst staan in
 pijplijn ervan maakt.
 
 Alle kolomnamen volgen de conventie
-[`physiquant__unit`](https://github.com/energietransitie/physiquant__unit): eenheid na de dubbele
+[`physiquant__unit`](https://github.com/henriterhofte/physiquant__unit): eenheid na de dubbele
 underscore.
 
 Rijaantallen, dekkingscijfers en de zomertijd- en aanvoer/retour-toetsuitkomsten in dit document zijn

@@ -51,7 +51,7 @@ vorm van precies één brontabel.
 
 ## 3. Kolomvertaling
 
-Conform `physiquant__unit` (<https://github.com/energietransitie/physiquant__unit>): de eenheid staat
+Conform `physiquant__unit` (<https://github.com/henriterhofte/physiquant__unit>): de eenheid staat
 in de naam na de dubbele underscore, `_cum` alleen voor een meterstand. Omdat de bron aggregaten
 levert, krijgt elke statistiekkolom een suffix vóór die dubbele underscore: `_mean` → `_gem`,
 `_median` → `_med`, `_lower_quartile` → `_q25`, `_upper_quartile` → `_q75`, `_std` → `_std`.
